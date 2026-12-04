@@ -2,30 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://참조은티켓.com/</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/limit-guide</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/fee-report</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/privacy-check</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/warning-signs</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/process</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://참조은티켓.com/faq</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
