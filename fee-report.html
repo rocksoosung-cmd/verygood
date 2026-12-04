@@ -1,85 +1,175 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>신용카드 상품권 정산 수수료 비교 및 실부담금 리포트 | 참조은티켓</title>
-<meta name="description" content="신용카드 모바일 상품권 정산 시 발생하는 수수료 산정 원리와 비교 기준, 비정상 초저수수료 유인 피해 예방법을 안내합니다.">
+<title>신용카드 현금화 수수료 90% 비교 기준 및 12개월 할부 정산표 | 참조은티켓</title>
+<meta name="description" content="신용카드 현금화 수수료율과 90% 실수령액 산정 기준을 투명하게 공개합니다. 100만 원부터 1,000만 원까지 12개월 할부 월 납입액 비교 및 초저수수료 사기 판별 가이드.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://참조은티켓.com/fee-report">
 <link rel="icon" href="assets/images/favicon-16x16.png">
 <meta property="og:type" content="article">
-<meta property="og:title" content="신용카드 상품권 정산 수수료 비교 및 실부담금 리포트">
-<meta property="og:description" content="투명한 수수료 공제율 계산법과 사기 업체의 초저수수료 미끼 구별법">
-<meta property="og:image" content="https://참조은티켓.com/assets/images/verygood(6).webp">
+<meta property="og:title" content="신용카드 현금화 수수료 90% 비교 기준 및 12개월 할부 정산표 | 참조은티켓">
+<meta property="og:description" content="금액대별 실 입금액(90%)과 12개월 할부 월 상환 부담액, 사기 업체 구별 기준 총정리.">
+<meta property="og:image" content="https://참조은티켓.com/og-image.png">
 <meta property="og:url" content="https://참조은티켓.com/fee-report">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "신용카드 상품권 정산 수수료 비교 및 실부담금 리포트",
-  "image": "https://참조은티켓.com/assets/images/verygood(6).webp",
-  "author": { "@type": "Organization", "name": "참조은티켓" }
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "참조은티켓 홈", "item": "https://참조은티켓.com/" },
+        { "@type": "ListItem", "position": 2, "name": "신용카드 현금화 수수료 비교 기준", "item": "https://참조은티켓.com/fee-report" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "신용카드 현금화 수수료 90% 정산 기준 및 12개월 할부 금액별 비교표",
+      "author": { "@type": "Organization", "name": "참조은티켓" },
+      "publisher": { "@type": "Organization", "name": "참조은티켓" },
+      "mainEntityOfPage": "https://참조은티켓.com/fee-report"
+    }
+  ]
 }
 </script>
+
 <style>
-  :root { --bg: #f8fafc; --surface: #ffffff; --line: #e2e8f0; --text-main: #1e293b; --text-muted: #64748b; --pastel-blue: #60a5fa; --pastel-indigo: #818cf8; --pastel-blue-soft: #eff6ff; }
+  :root { --bg: #f8fafc; --surface: #ffffff; --line: #e2e8f0; --text-main: #0f172a; --text-muted: #475569; --brand: #2563eb; --brand-soft: #eff6ff; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; padding-bottom: calc(76px + env(safe-area-inset-bottom)); word-break: keep-all; }
+  body { background: var(--bg); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif; line-height: 1.75; padding-bottom: calc(78px + env(safe-area-inset-bottom)); word-break: keep-all; }
   a { color: inherit; text-decoration: none; }
-  .wrap { width: min(860px, calc(100% - 36px)); margin: 0 auto; }
-  .topbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--line); height: 60px; display: flex; align-items: center; }
-  .topbar-in { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-  .brand { font-size: 16px; font-weight: 800; color: #3182f6;}
-  .breadcrumb { font-size: 13px; color: var(--text-muted); margin: 24px 0 16px; }
-  .post-header { margin-bottom: 32px; }
-  .post-header h1 { font-size: clamp(24px, 3.5vw, 34px); font-weight: 850; letter-spacing: -0.6px; margin-bottom: 12px; }
-  .post-img { width: 100%; border-radius: 16px; margin-bottom: 28px; box-shadow: 0 10px 24px rgba(0,0,0,0.06); }
-  .content h2 { font-size: 20px; font-weight: 800; border-left: 4px solid var(--pastel-blue); padding-left: 12px; margin: 34px 0 16px; }
-  .content p { font-size: 15px; color: #334155; margin-bottom: 18px; }
-  .content ul { padding-left: 20px; margin-bottom: 22px; font-size: 14.5px; color: #334155; }
-  .content li { margin-bottom: 8px; }
-  .formula-card { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px; margin: 24px 0; font-family: monospace; font-size: 15px; color: #0f172a; }
-  .back-btn { display: inline-flex; padding: 10px 18px; background: #ffffff; border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px; font-weight: 700; margin-top: 30px; }
-  .fixed-action-bar { position: fixed; bottom: 0; left: 0; right: 0; height: calc(60px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #ffffff; display: flex; z-index: 999999; box-shadow: 0 -4px 20px rgba(0,0,0,0.08); border-top: 1px solid var(--line); }
-  .action-btn { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; gap: 8px; border-right: 1px solid rgba(0,0,0,0.05); }
-  .action-phone { background: #00c73c; color: #fff !important; }
-  .action-channel { background: #fee500; color: #111 !important; }
+  .wrap { width: min(960px, calc(100% - 36px)); margin: 0 auto; }
+  .topbar { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; }
+  .topbar-in { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { font-size: 18px; font-weight: 900; color: var(--brand); }
+  .gnb { display: flex; gap: 16px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+  .gnb a.active, .gnb a:hover { color: var(--brand); }
+  .sub-hero { padding: 44px 0; background: linear-gradient(180deg, #eff6ff 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+  .breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 12px; }
+  .sub-hero h1 { font-size: clamp(24px, 3.4vw, 36px); font-weight: 900; line-height: 1.3; margin-bottom: 14px; }
+  .sub-hero p { font-size: 15.5px; color: var(--text-muted); }
+  .content { padding: 44px 0; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin-bottom: 24px; }
+  .card h2 { font-size: 21px; font-weight: 850; margin-bottom: 14px; }
+  .card p { font-size: 15px; color: #334155; margin-bottom: 12px; }
+  .card ul { margin: 10px 0 14px 20px; font-size: 14.5px; color: #334155; }
+  .card li { margin-bottom: 8px; }
+  .table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; margin: 16px 0; }
+  table { width: 100%; min-width: 580px; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; }
+  thead { background: #f8fafc; }
+  .warn { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; border-radius: 10px; font-size: 14px; color: #7f1d1d; margin-top: 16px; }
+  .nav-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
+  .nav-links a { background: #fff; border: 1px solid var(--line); padding: 14px; border-radius: 12px; font-size: 14px; font-weight: 700; text-align: center; }
+  .nav-links a:hover { border-color: var(--brand); color: var(--brand); }
+  .fixed-action-bar { position: fixed; bottom: 0; left: 0; right: 0; height: calc(64px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #fff; display: flex; z-index: 9999; border-top: 1px solid #e2e8f0; }
+  .action-btn { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 15.5px; font-weight: 850; gap: 8px; }
+  .action-phone { background: #16a34a; color: #fff; }
+  .action-channel { background: #fee500; color: #111; }
+  @media (max-width: 768px) { .gnb { display: none; } .nav-links { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap topbar-in"><a href="/" class="brand">참조은티켓</a><a href="/" style="font-size:13px; font-weight:700; color:var(--text-muted);">메인으로 이동</a></div></header>
-<main class="wrap">
-  <div class="breadcrumb"><a href="/">홈</a> &gt; <span>수수료 비교 리포트</span></div>
-  <article class="post-header">
-    <h1>신용카드 상품권 정산 수수료 비교 및 실부담금 리포트</h1>
-    <img src="assets/images/verygood(6).webp" alt="신용카드 수수료 비교 가이드" class="post-img">
-    <div class="content">
-      <p>신용카드 모바일 상품권 정산 시 수수료는 PG 결제 수수료, 상품권 유통 할인율, 매입사의 전산 비용으로 구성됩니다. 투명한 사전 고지 체계를 확인해야 추가 공제 피해를 막을 수 있습니다.</p>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="/" class="brand">참조은티켓 · 신용카드 현금화</a>
+    <nav class="gnb">
+      <a href="/limit-guide">한도 확인</a>
+      <a href="/fee-report" class="active">수수료 비교</a>
+      <a href="/process">매입 절차</a>
+      <a href="/privacy-check">개인정보</a>
+      <a href="/warning-signs">피해 예방</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+  </div>
+</header>
 
-      <h2>1. 정상 정산 수수료 산정 공식</h2>
-      <div class="formula-card">
-        [실 수령액] = [결제 상품권 총액] - (가맹점 결제 수수료 + 유통 할인율)
+<section class="sub-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">홈</a> &gt; 신용카드 현금화 수수료 비교 기준</div>
+    <h1>신용카드 현금화 수수료 90% 기준 및<br>12개월 할부 금액별 실수령액 비교표</h1>
+    <p>결제 전 최종 입금액을 1원 단위까지 사전 확정하여 추가 공제 없는 투명한 정산 기준을 안내합니다.</p>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <article class="card">
+      <h2>1. 금액대별 실수령액 및 12개월 할부 월 납입액 시뮬레이션</h2>
+      <p>참조은티켓은 제휴 모바일 상품권(만지락 꼼지락 등) 정식 매입 기준 <strong>최대 90% 지급률</strong>을 적용합니다. 특히 차일드페이 할부 라인 이용 시 최대 12개월 할부로 나눌 수 있어 매월 상환 부담을 크게 낮출 수 있습니다.</p>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>상품권 결제 금액</th>
+              <th>적용 라인</th>
+              <th>실 입금액 (90% 기준)</th>
+              <th>6개월 할부 시 월 납입</th>
+              <th>12개월 할부 시 월 납입</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>100만 원</strong></td>
+              <td>세틀뱅크 / 차일드페이</td>
+              <td style="color:#059669; font-weight:800;">900,000원</td>
+              <td>월 166,667원</td>
+              <td>월 83,333원</td>
+            </tr>
+            <tr>
+              <td><strong>300만 원</strong></td>
+              <td>차일드페이 (1회 결제)</td>
+              <td style="color:#059669; font-weight:800;">2,700,000원</td>
+              <td>월 500,000원</td>
+              <td>월 250,000원</td>
+            </tr>
+            <tr>
+              <td><strong>500만 원</strong></td>
+              <td>차일드페이 (1회 최대)</td>
+              <td style="color:#059669; font-weight:800;">4,500,000원</td>
+              <td>월 833,333원</td>
+              <td>월 416,667원</td>
+            </tr>
+            <tr>
+              <td><strong>1,000만 원</strong></td>
+              <td>차일드페이 (500만×2회)</td>
+              <td style="color:#059669; font-weight:800;">9,000,000원</td>
+              <td>월 1,666,667원</td>
+              <td>월 833,333원</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
-      <p>정식 매입 업체는 결제 전 위 공식에 따른 실 수령액을 원 단위까지 고지하며, 진행 후 보증금이나 전산 처리비 등의 명목으로 추가 차감을 요구하지 않습니다.</p>
+      <p style="font-size:13px; color:#64748b;">※ 삼성카드는 세틀뱅크 라인을 통해 월 100만 원 일시불 결제만 가능하며, 12개월 할부 및 500만~1,000만 원 결제는 삼성 외 카드사(차일드페이)로 진행됩니다.</p>
+    </article>
 
-      <h2>2. 초저수수료(5% 미만) 과장 광고 주의</h2>
-      <p>유통 구조상 5% 미만의 수수료는 불가능합니다. 이런 조건을 제시하는 곳은 다음과 같은 패턴을 보입니다.</p>
+    <article class="card">
+      <h2>2. 비정상 초저수수료(95~98% 지급) 사기 업체 구별법</h2>
+      <p>정상적인 모바일 상품권 도매 유통 구조에서는 PG 결제 수수료와 매입 유통 마진이 발생하기 때문에 실제 지급률이 <strong>88%~90% 선</strong>에서 형성됩니다.</p>
       <ul>
-        <li><strong>선결제 후 추가 공제:</strong> 처음에는 5%라고 안내한 뒤, 결제가 완료되면 부가세 명목으로 30~40%를 일방 공제하는 행위.</li>
+        <li><strong>미끼 수수료 후 먹튀:</strong> "수수료 2~3%만 떼고 97% 입금해 준다"며 상품권 핀번호만 먼저 전송받은 뒤 연락을 두절하는 수법입니다.</li>
+        <li><strong>전산 오류 빙자 추가 결제 유도:</strong> 결제 완료 후 "한도 해제를 위해 100만 원을 한 번 더 결제해야 기존 금액과 합산 입금된다"고 속이는 전형적인 피싱입니다.</li>
+        <li><strong>참조은티켓 안전 원칙:</strong> 상담 시 안내한 정산율에서 단 1원도 추가 공제하지 않으며, 결제 확인 즉시 5분 내 입금을 원칙으로 합니다.</li>
       </ul>
+      <div class="warn">
+        <strong>🚨 주의:</strong> 상담 과정에서 카드 앞면 전체 사진, 카드 비밀번호 앞 2자리, CVC 번호를 요구하는 곳은 100% 불법 대리 결제 사기 업체이므로 즉시 대화를 중단하셔야 합니다.
+      </div>
+    </article>
 
-      <h2>3. 합리적인 수수료 확인 체크포인트</h2>
-      <ul>
-        <li>상담 시 <strong>"실제 입금되는 최종 금액"</strong>을 명확히 물어볼 것.</li>
-        <li>결제 전 확정된 견적 내역을 메신저 기록으로 남겨둘 것.</li>
-      </ul>
-      <a href="/" class="back-btn">← 전체 가이드 목록으로 돌아가기</a>
+    <div class="nav-links">
+      <a href="/limit-guide">← 카드사별 한도 조회 방법</a>
+      <a href="/">신용카드 현금화 메인</a>
+      <a href="/process">결제 후 5분 매입 절차 →</a>
     </div>
-  </article>
+  </div>
 </main>
+
 <div class="fixed-action-bar">
-  <a href="tel:01056491280" class="action-btn action-phone">📞 전화 상담</a>
-  <a href="https://verygood.channel.io" target="_blank" rel="noopener noreferrer" class="action-btn action-channel">💬 채널톡 문의</a>
+  <a href="tel:010-5649-1280" class="action-btn action-phone">📞 010-5649-1280 견적문의</a>
+  <a href="https://verygood.channel.io" target="_blank" rel="noopener noreferrer" class="action-btn action-channel">💬 24시 채널톡 문의</a>
 </div>
 </body>
 </html>
