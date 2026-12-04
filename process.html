@@ -1,92 +1,145 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>모바일 상품권 매입 4단계 정식 진행 절차 가이드 | 참조은티켓</title>
-<meta name="description" content="한도 확인부터 매입 품목 선정, 본인 직접 인증 결제, 유효성 검증 및 5분 송금까지의 안전 매입 과정을 안내합니다.">
+<title>신용카드 현금화 정식 매입 절차 4단계 (결제 후 5분 입금) | 참조은티켓</title>
+<meta name="description" content="제휴 모바일 상품권몰(페이솜땀 등)에서 본인 카드로 상품권 결제 후 참조은티켓에서 즉시 매입 정산받는 4단계 실전 매뉴얼. 세틀뱅크·차일드페이 선택 방법 안내.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://참조은티켓.com/process">
 <link rel="icon" href="assets/images/favicon-16x16.png">
 <meta property="og:type" content="article">
-<meta property="og:title" content="모바일 상품권 매입 4단계 정식 진행 절차 가이드">
-<meta property="og:description" content="투명하고 안전한 상품권 정산 4단계 로드맵">
-<meta property="og:image" content="https://참조은티켓.com/assets/images/verygood(5).webp">
+<meta property="og:title" content="신용카드 현금화 정식 매입 절차 4단계 (결제 후 5분 입금) | 참조은티켓">
+<meta property="og:description" content="상담 신청부터 제휴 상품권몰 본인 결제, 핀번호 매입 승인, 5분 내 계좌 입금까지 상세 진행 과정.">
+<meta property="og:image" content="https://참조은티켓.com/og-image.png">
 <meta property="og:url" content="https://참조은티켓.com/process">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "모바일 상품권 매입 4단계 정식 진행 절차 가이드",
-  "image": "https://참조은티켓.com/assets/images/verygood(5).webp",
-  "author": { "@type": "Organization", "name": "참조은티켓" }
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "참조은티켓 홈", "item": "https://참조은티켓.com/" },
+        { "@type": "ListItem", "position": 2, "name": "모바일 상품권 정식 매입 절차", "item": "https://참조은티켓.com/process" }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "참조은티켓 모바일 상품권 정식 매입 4단계",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "상담 및 결제 라인 확인", "text": "보유 카드사와 희망 금액 확인 후 세틀뱅크 또는 차일드페이 라인을 배정받습니다." },
+        { "@type": "HowToStep", "position": 2, "name": "제휴 상품권몰 회원가입 및 결제", "text": "공식 상품권몰(페이솜땀 등)에서 만지락 꼼지락 상품권을 본인 카드로 직접 결제합니다." },
+        { "@type": "HowToStep", "position": 3, "name": "결제 내역 및 핀번호 전달", "text": "발급된 상품권 내역을 참조은티켓 상담 채널로 전달하여 매입 승인을 요청합니다." },
+        { "@type": "HowToStep", "position": 4, "name": "본인 명의 계좌 5분 입금", "text": "전산 검증 완료 즉시 본인 계좌로 매입 대금이 송금됩니다." }
+      ]
+    }
+  ]
 }
 </script>
+
 <style>
-  :root { --bg: #f8fafc; --surface: #ffffff; --line: #e2e8f0; --text-main: #1e293b; --text-muted: #64748b; --pastel-blue: #60a5fa; --pastel-blue-soft: #eff6ff; }
+  :root { --bg: #f8fafc; --surface: #ffffff; --line: #e2e8f0; --text-main: #0f172a; --text-muted: #475569; --brand: #2563eb; --brand-soft: #eff6ff; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; padding-bottom: calc(76px + env(safe-area-inset-bottom)); word-break: keep-all; }
+  body { background: var(--bg); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif; line-height: 1.75; padding-bottom: calc(78px + env(safe-area-inset-bottom)); word-break: keep-all; }
   a { color: inherit; text-decoration: none; }
-  .wrap { width: min(860px, calc(100% - 36px)); margin: 0 auto; }
-  .topbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--line); height: 60px; display: flex; align-items: center; }
-  .topbar-in { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-  .brand { font-size: 16px; font-weight: 800; color:#3182f6;}
-  .breadcrumb { font-size: 13px; color: var(--text-muted); margin: 24px 0 16px; }
-  .post-header { margin-bottom: 32px; }
-  .post-header h1 { font-size: clamp(24px, 3.5vw, 34px); font-weight: 850; letter-spacing: -0.6px; margin-bottom: 12px; }
-  .post-img { width: 100%; border-radius: 16px; margin-bottom: 28px; box-shadow: 0 10px 24px rgba(0,0,0,0.06); }
-  .content h2 { font-size: 20px; font-weight: 800; border-left: 4px solid var(--pastel-blue); padding-left: 12px; margin: 34px 0 16px; }
-  .content p { font-size: 15px; color: #334155; margin-bottom: 18px; }
-  .step-box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 18px; }
-  .step-num { font-size: 12px; font-weight: 800; color: #3182f6; background: var(--pastel-blue-soft); padding: 3px 8px; border-radius: 6px; display: inline-block; margin-bottom: 8px; }
-  .back-btn { display: inline-flex; padding: 10px 18px; background: #ffffff; border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px; font-weight: 700; margin-top: 30px; }
-  .fixed-action-bar { position: fixed; bottom: 0; left: 0; right: 0; height: calc(60px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #ffffff; display: flex; z-index: 999999; box-shadow: 0 -4px 20px rgba(0,0,0,0.08); border-top: 1px solid var(--line); }
-  .action-btn { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; gap: 8px; border-right: 1px solid rgba(0,0,0,0.05); }
-  .action-phone { background: #00c73c; color: #fff !important; }
-  .action-channel { background: #fee500; color: #111 !important; }
+  .wrap { width: min(960px, calc(100% - 36px)); margin: 0 auto; }
+  .topbar { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; }
+  .topbar-in { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { font-size: 18px; font-weight: 900; color: var(--brand); }
+  .gnb { display: flex; gap: 16px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+  .gnb a.active, .gnb a:hover { color: var(--brand); }
+  .sub-hero { padding: 44px 0; background: linear-gradient(180deg, #eff6ff 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+  .breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 12px; }
+  .sub-hero h1 { font-size: clamp(24px, 3.4vw, 36px); font-weight: 900; line-height: 1.3; margin-bottom: 14px; }
+  .sub-hero p { font-size: 15.5px; color: var(--text-muted); }
+  .content { padding: 44px 0; }
+  .step-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+  .step-badge { display: inline-block; background: var(--brand); color: #fff; font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+  .step-box h2 { font-size: 20px; font-weight: 850; margin-bottom: 10px; }
+  .step-box p { font-size: 15px; color: #334155; margin-bottom: 10px; }
+  .step-box ul { margin: 8px 0 0 20px; font-size: 14.5px; color: #334155; }
+  .step-box li { margin-bottom: 6px; }
+  .nav-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
+  .nav-links a { background: #fff; border: 1px solid var(--line); padding: 14px; border-radius: 12px; font-size: 14px; font-weight: 700; text-align: center; }
+  .nav-links a:hover { border-color: var(--brand); color: var(--brand); }
+  .fixed-action-bar { position: fixed; bottom: 0; left: 0; right: 0; height: calc(64px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #fff; display: flex; z-index: 9999; border-top: 1px solid #e2e8f0; }
+  .action-btn { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 15.5px; font-weight: 850; gap: 8px; }
+  .action-phone { background: #16a34a; color: #fff; }
+  .action-channel { background: #fee500; color: #111; }
+  @media (max-width: 768px) { .gnb { display: none; } .nav-links { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap topbar-in"><a href="/" class="brand">참조은티켓</a><a href="/" style="font-size:13px; font-weight:700; color:var(--text-muted);">메인으로 이동</a></div></header>
-<main class="wrap">
-  <div class="breadcrumb"><a href="/">홈</a> &gt; <span>진행 절차 가이드</span></div>
-  <article class="post-header">
-    <h1>모바일 상품권 매입 4단계 정식 진행 절차</h1>
-    <img src="assets/images/verygood(5).webp" alt="진행 절차" class="post-img">
-    <div class="content">
-      <p>방문 없이 스마트폰에서 100% 비대면으로 이루어지는 정산 절차입니다. 결제는 공인 가맹점 결제창을 통해 안전하게 진행됩니다.</p>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="/" class="brand">참조은티켓 · 신용카드 현금화</a>
+    <nav class="gnb">
+      <a href="/limit-guide">한도 확인</a>
+      <a href="/fee-report">수수료 비교</a>
+      <a href="/process" class="active">매입 절차</a>
+      <a href="/privacy-check">개인정보</a>
+      <a href="/warning-signs">피해 예방</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+  </div>
+</header>
 
-      <h2>안전 정산 4단계 로드맵</h2>
-      
-      <div class="step-box">
-        <span class="step-num">STEP 01</span>
-        <h3 style="font-size:16.5px; font-weight:750; margin-bottom:8px;">한도 대조 및 상담 접수</h3>
-        <p style="font-size:14px; color:#475569; margin:0;">카드사 앱에서 상품권 결제 잔여 한도를 확인한 후 공식 채널을 통해 금액을 접수합니다.</p>
-      </div>
+<section class="sub-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">홈</a> &gt; 모바일 상품권 정식 매입 절차</div>
+    <h1>제휴 상품권몰 결제 후 참조은티켓<br>5분 즉시 매입 정산 상세 절차</h1>
+    <p>비대면 100% 본인 직접 결제 방식으로 안전하고 빠르게 정산받는 단계별 가이드입니다.</p>
+  </div>
+</section>
 
-      <div class="step-box">
-        <span class="step-num">STEP 02</span>
-        <h3 style="font-size:16.5px; font-weight:750; margin-bottom:8px;">매입 품목 선정 및 견적 확정</h3>
-        <p style="font-size:14px; color:#475569; margin:0;">모바일 상품권(컬쳐랜드, 해피머니 등)을 지정받고, 실 수령액을 사전에 확정합니다.</p>
-      </div>
+<main class="content">
+  <div class="wrap">
+    <article class="step-box">
+      <span class="step-badge">STEP 01 · 상담 및 라인 배정</span>
+      <h2>1. 희망 금액 및 보유 카드사 확인</h2>
+      <p>전화(010-5649-1280) 또는 24시간 채널톡으로 희망하시는 정산 금액과 사용하실 카드사를 알려주시면 가장 유리한 결제 라인을 안내해 드립니다.</p>
+      <ul>
+        <li><strong>삼성카드:</strong> 세틀뱅크 라인 배정 (월 최대 100만 원 일시불 결제)</li>
+        <li><strong>신한·KB국민·현대·롯데·하나·우리 등 타 카드사:</strong> 차일드페이 라인 배정 (1회 500만 원 × 1일 2회 = 최대 1,000만 원 한도 / 최대 12개월 할부 가능)</li>
+      </ul>
+    </article>
 
-      <div class="step-box">
-        <span class="step-num">STEP 03</span>
-        <h3 style="font-size:16.5px; font-weight:750; margin-bottom:8px;">본인 직접 결제 진행</h3>
-        <p style="font-size:14px; color:#475569; margin:0;">본인의 앱카드로 직접 결제를 완료하고, 발급된 핀번호를 전달합니다.</p>
-      </div>
+    <article class="step-box">
+      <span class="step-badge">STEP 02 · 제휴 상품권몰 본인 결제</span>
+      <h2>2. 제휴 상품권몰(페이솜땀 등) 가입 및 모바일 상품권 결제</h2>
+      <p>안내받으신 공식 모바일 상품권몰에 본인 명의로 간단히 회원가입한 후, 지정된 공인 모바일 상품권(만지락 꼼지락 5만 원권 등)을 희망 수량만큼 장바구니에 담아 결제합니다.</p>
+      <ul>
+        <li>결제 수단 선택 화면에서 <strong>[카드 결제]</strong> 선택 후 안내받은 PG(세틀뱅크 또는 차일드페이)를 체크합니다.</li>
+        <li>차일드페이 선택 시 일시불부터 <strong>최대 12개월 할부</strong>까지 원하는 할부 개월 수를 직접 선택해 앱카드로 본인 인증 결제합니다.</li>
+        <li>500만 원 초과(최대 1,000만 원) 진행 시 1회차 500만 원 승인 후 2회차 잔여 금액을 이어서 결제합니다.</li>
+      </ul>
+    </article>
 
-      <div class="step-box">
-        <span class="step-num">STEP 04</span>
-        <h3 style="font-size:16.5px; font-weight:750; margin-bottom:8px;">전산 확인 후 5분 송금</h3>
-        <p style="font-size:14px; color:#475569; margin:0;">유효성이 확인되는 즉시 결제한 카드 명의자와 일치하는 통장으로 5분 이내 입금 처리됩니다.</p>
-      </div>
-      <a href="/" class="back-btn">← 전체 가이드 목록으로 돌아가기</a>
+    <article class="step-box">
+      <span class="step-badge">STEP 03 · 매입 접수 및 검증</span>
+      <h2>3. 결제 완료 내역 및 상품권 핀번호 전달</h2>
+      <p>상품권 결제가 완료되면 마이페이지 또는 알림톡으로 발급된 상품권 핀번호·주문 내역을 참조은티켓 상담창에 전달해 주세요. 접수 즉시 전산 매입 확인이 시작됩니다.</p>
+    </article>
+
+    <article class="step-box">
+      <span class="step-badge">STEP 04 · 5분 내 계좌 송금</span>
+      <h2>4. 매입 승인 완료 즉시 본인 계좌 입금</h2>
+      <p>전산 핀번호 확인이 끝나는 즉시 카드 소유주 본인 명의 은행 계좌로 사전 안내된 정산 대금(최대 90%)이 평균 5분 이내에 입금됩니다.</p>
+    </article>
+
+    <div class="nav-links">
+      <a href="/fee-report">← 수수료 및 12개월 할부표</a>
+      <a href="/">신용카드 현금화 메인</a>
+      <a href="/privacy-check">안전한 개인정보 보호 수칙 →</a>
     </div>
-  </article>
+  </div>
 </main>
+
 <div class="fixed-action-bar">
-  <a href="tel:01056491280" class="action-btn action-phone">📞 전화 상담</a>
-  <a href="https://verygood.channel.io" target="_blank" rel="noopener noreferrer" class="action-btn action-channel">💬 채널톡 문의</a>
+  <a href="tel:010-5649-1280" class="action-btn action-phone">📞 010-5649-1280 즉시상담</a>
+  <a href="https://verygood.channel.io" target="_blank" rel="noopener noreferrer" class="action-btn action-channel">💬 24시 채널톡 문의</a>
 </div>
 </body>
 </html>
